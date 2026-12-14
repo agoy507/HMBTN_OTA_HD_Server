@@ -1,0 +1,20 @@
+name: Verify HD OTA Manifest and Delta Layers
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run server tool unit tests
+        run: python tests/test_server_tools.py
+      - name: Verify hd_manifest.json against all enabled delta layers
+        run: python tools/publish_manifest.py --verify-only

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "pack_revision": 1,
+  "min_launcher_ver": "02.07",
+  "latest_launcher_ver": "02.07",
+  "launcher_note": "Dual-OTA + Stacked Multi-Layer HDPK ready",
+  "prune_unlisted": 1,
+  "layers": []
+}
