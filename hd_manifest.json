@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "pack_revision": 5,
+  "min_launcher_ver": "02.08",
+  "latest_launcher_ver": "02.11",
+  "launcher_note": "OTA #5 (Phase N + Full Penyu v2.0 31-Room Coverage): F1 Racecar, Steam Train, Pickup Truck, Garage Props, 12 Harbour Bags, 4-Season Track Terrain & Sakura Canopy + 431 Penyu Shift Aliases & 374 QOI Sub-Crops",
+  "prune_unlisted": 1,
+  "layers": [
+    {
+      "id": "hd_layer_15_r_revisions_p2",
+      "priority": 242,
+      "version": 3,
+      "enabled": 1,
+      "file": "layers/hd_layer_15_r_revisions_p2.pak",
+      "size": 24470145,
+      "tex_count": 382,
+      "sha256": "ce69861a62b295ae44ef27090a8e06b6656601f91f2926f5596187e5920fcac6"
+    },
+    {
+      "id": "hd_layer_15_r_revisions_p1",
+      "priority": 240,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_15_r_revisions_p1.pak",
+      "size": 21144838,
+      "tex_count": 157,
+      "sha256": "56bd389f9a3e9ce33c74c42a815204ddc08e9a03f60e17614ab0dbd58663f0de"
+    },
+    {
+      "id": "hd_layer_12_p_portraits_p2",
+      "priority": 212,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_12_p_portraits_p2.pak",
+      "size": 23715560,
+      "tex_count": 199,
+      "sha256": "7ddc6913bb0b9ca7f6d2a6b0d61851c63217d3018c7d076a76857508d45b1659"
+    },
+    {
+      "id": "hd_layer_12_p_portraits_p1",
+      "priority": 210,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_12_p_portraits_p1.pak",
+      "size": 20172427,
+      "tex_count": 199,
+      "sha256": "99a090acb62b4611685273709bbf34150cd3e586c76e6147c79a6b8733bb72c3"
+    },
+    {
+      "id": "hd_layer_01_b2_harbour",
+      "priority": 200,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_01_b2_harbour.pak",
+      "size": 24772753,
+      "tex_count": 466,
+      "sha256": "f2a7802900f0af07b2284f27b41a9f0e7e342294016b66b6173303df2cd7ca68"
+    },
+    {
+      "id": "hd_layer_02_ab_claire_animals",
+      "priority": 150,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_02_ab_claire_animals.pak",
+      "size": 20159594,
+      "tex_count": 854,
+      "sha256": "8819e369ce74cd14c9abefb04ff7a729c88d312970668dd8ee02c22507d7b7a8"
+    },
+    {
+      "id": "hd_layer_09_e_chars_p3",
+      "priority": 134,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_09_e_chars_p3.pak",
+      "size": 21935001,
+      "tex_count": 616,
+      "sha256": "5fdb5932e8160670a8dd5bb82ddad9a64c2ca39341e9f2e25224b5f1506dc78d"
+    },
+    {
+      "id": "hd_layer_09_e_chars_p2",
+      "priority": 132,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_09_e_chars_p2.pak",
+      "size": 24053074,
+      "tex_count": 978,
+      "sha256": "20156daf8e17d9f558adf8ed215fdd6df279b0e40fe6052ea8d488cfdc66d9f9"
+    },
+    {
+      "id": "hd_layer_09_e_chars_p1",
+      "priority": 130,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_09_e_chars_p1.pak",
+      "size": 19584626,
+      "tex_count": 687,
+      "sha256": "3069187f0f8f395ca02776bc5c5287bb61652901d566aaeeeb787315c8c57c6a"
+    },
+    {
+      "id": "hd_layer_04_world_env_p6",
+      "priority": 120,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p6.pak",
+      "size": 21895799,
+      "tex_count": 170,
+      "sha256": "80b74a502cc59a6dc3bffc27de030afd4767500a91116af82640dfbf9a3b730c"
+    },
+    {
+      "id": "hd_layer_04_world_env_p5",
+      "priority": 118,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p5.pak",
+      "size": 21049157,
+      "tex_count": 221,
+      "sha256": "f77de6d706bbf2c01196f8a759aaa0ece25865f69ef9147fc20ff8bea4d8021f"
+    },
+    {
+      "id": "hd_layer_04_world_env_p4",
+      "priority": 116,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p4.pak",
+      "size": 22399075,
+      "tex_count": 670,
+      "sha256": "96f95bbc6a5d9baaa33a5b6bb390f19a09d0289df8fa7f1bdc52976d899d53c8"
+    },
+    {
+      "id": "hd_layer_04_world_env_p3",
+      "priority": 114,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p3.pak",
+      "size": 23089776,
+      "tex_count": 587,
+      "sha256": "f29d337d25fb3158f7d8b54b117eb5d2c9b7412acbee845a1328fd21af886e0c"
+    },
+    {
+      "id": "hd_layer_04_world_env_p2",
+      "priority": 112,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p2.pak",
+      "size": 23400992,
+      "tex_count": 100,
+      "sha256": "cccecb243ae1e309609390ac9f6f14c7acd6f6d0449579e9bd1a3f026c5acd53"
+    },
+    {
+      "id": "hd_layer_04_world_env_p1",
+      "priority": 110,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_04_world_env_p1.pak",
+      "size": 22934066,
+      "tex_count": 308,
+      "sha256": "ecf845408ca8de3e46f4cc5f16e23fbb3b12fe819995c976c167a26ce4b963c4"
+    },
+    {
+      "id": "hd_layer_03_c_items_crops",
+      "priority": 100,
+      "version": 2,
+      "enabled": 1,
+      "file": "layers/hd_layer_03_c_items_crops.pak",
+      "size": 22710979,
+      "tex_count": 1010,
+      "sha256": "3b6d5109ee025f271ba3e78a5f41ab548f861137a986313bdeb76d57fbe836ab"
+    }
+  ]
+}
