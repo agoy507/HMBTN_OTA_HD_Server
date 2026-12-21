@@ -35,6 +35,18 @@ Total **16 layer** (`381.87 MiB` di server; masing-masing layer `<= 25 MiB`):
 - **Download PKG (`v02.17`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.17) (`616,431,616` byte, `SHA-256: 40ef87c4eea932b930350271ff4fd7ebc520f5f75af2ceae8b8db0ba931769df`)
 - Seluruh layer OTA hingga **`pack_revision: 10`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 10u`, `V20_HD_MAX_LAYERS = 24u`).
 
+### Info Versi Launcher
+| Item | Nilai |
+| --- | --- |
+| Versi launcher terbaru | **`02.17`** (`V2.17`) |
+| Versi minimum untuk OTA HD | **`02.08`** (`min_launcher_ver`) |
+| Revisi HD bawaan PKG | **`pack_revision: 10`** (`V20_BAKED_HD_REV = 10u`) |
+| Kapasitas maks. layer OTA | **`24` layer** (`V20_HD_MAX_LAYERS = 24u`) |
+| Perubahan jaringan `v02.17` | Buffer baca `64 KiB`, `sceNetPoolCreate` `128 KiB`, timeout HD `30s`, fallback per-layer (`github.io` → `raw.githubusercontent.com`), checkpoint `state.ini` per-layer |
+
+- **Cara cek versi launcher yang terpasang:** lihat teks status saat splash screen (format `V2.17 | PENYU ... | HD R10 ...`) atau baris pertama `/data/HMBTN_V20_OTA/launcher.log`.
+- **Saat update launcher:** cukup install PKG versi terbaru langsung menimpa `HMBT20002` — folder data dan save di `/data/HMBTN_V20_OTA/` tetap aman.
+
 Langkah instalasi:
 1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
 2. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
