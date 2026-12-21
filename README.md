@@ -69,3 +69,32 @@ Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`H
 ### Transfer ke PS4 Offline (Pilih Salah Satu)
 - **Cara A — Flashdisk USB (exFAT / FAT32):** salin folder `hd_layers` dan `code` ke `/data/HMBTN_V20_OTA/` lewat **PS4-Xplorer**, lalu jalankan game (tahan **`R1`** saat boot bila WiFi PS4 mati).
 - **Cara B — FTP LAN (GoldHEN port `2121`):** aktifkan **GoldHEN -> Settings -> Server -> Enable FTP Server**, isi **IP PS4** dan **Port `2121`** pada downloader, lalu klik **`Kirim ke PS4 via FTP`**.
+
+---
+
+## 4. Cara Memakai / Import Memory Card `.mcr` (PS1)
+
+Game ini menyimpan kartu memori dalam format `card1_sipenyu.sav` / `card2_sipenyu.sav` di `/data/HMBTN_V20_OTA/saves/`, tetapi **`hmgame.dll` otomatis mengimpor file `.mcr` maupun `.mcd`** saat boot jika file `cardN_sipenyu.sav` untuk slot tersebut belum ada.
+
+### Langkah Import `.mcr` ke PS4
+1. Siapkan file memory card PS1 mentah (`131,072` byte / `128 KB`), lalu **ganti namanya** sesuai slot:
+   - Slot 1 → **`card1.mcr`** *(atau `card1.mcd`)*
+   - Slot 2 → **`card2.mcr`** *(atau `card2.mcd`)*
+2. Hubungkan ke PS4 lewat **FTP (GoldHEN port `2121`)** atau **PS4-Xplorer**, lalu buka folder:
+   ```text
+   /data/HMBTN_V20_OTA/saves/
+   ```
+3. **Penting — Jika `card1_sipenyu.sav` sudah ada:** game selalu memprioritaskan `card1_sipenyu.sav` dan **mengabaikan** `card1.mcr`. **Backup / pindahkan** (atau rename, mis. ke `card1_sipenyu.sav.lama`) file `card1_sipenyu.sav` *(dan `card1_sipenyu.sav.bak`)* terlebih dahulu. Lakukan hal yang sama untuk slot 2 bila mengimpor `card2.mcr`.
+4. Salin `card1.mcr` *(dan/atau `card2.mcr`)* ke `/data/HMBTN_V20_OTA/saves/`.
+5. Pastikan game sedang tertutup, lalu **jalankan game**. `hmgame.dll` otomatis membaca `card1.mcr` / `card2.mcr` dan mengonversinya menjadi `card1_sipenyu.sav` / `card2_sipenyu.sav` *(file asli `.mcr` tetap disimpan; salinan cadangan `.mcd` berada di `saves/backup_mcd/`)*.
+6. *(Catatan)* Jika kamu memakai **Save State** (`state_id_1.sav`..`state_id_5.sav`), memuat save state akan mengembalikan isi RAM saat state tersebut dibuat — untuk melihat save dari `.mcr` baru, pilih **Continue / Load** dari menu Memory Card di dalam game.
+
+### Urutan Pencarian File Kartu Memori (`hmgame.dll`)
+Untuk setiap slot (`%d` = `1` atau `2`) di `/data/HMBTN_V20_OTA/saves/`:
+1. `card%d_sipenyu.sav` *(utama — selalu diprioritaskan jika ada)*
+2. `card%d.mcd`
+3. `card%d.mcd.tmp`
+4. `card%d.mcr`
+5. Fallback pola `_%d.mcd` di folder `saves/`
+
+*(Di versi Windows Penyu, fitur dialog **Impor kartu memori (kartu 1)** juga mendukung `.sav`, `.mcd`, `.mcr`, `.gme`, `.vmp`, `.mc`, dan `.ddf`; di PS4 gunakan langkah salin `card1.mcr` / `card2.mcr` di atas.)*
