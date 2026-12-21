@@ -46,6 +46,7 @@ Total **16 layer** (`381.87 MiB` di server; masing-masing layer `<= 25 MiB`):
 
 - **Cara cek versi launcher yang terpasang:** lihat teks status saat splash screen (format `V2.17 | PENYU ... | HD R10 ...`) atau baris pertama `/data/HMBTN_V20_OTA/launcher.log`.
 - **Saat update launcher:** cukup install PKG versi terbaru langsung menimpa `HMBT20002` — folder data dan save di `/data/HMBTN_V20_OTA/` tetap aman.
+- **Versi Launcher terpisah (`HMBT00003`):** jika mencari **versi launcher** sebelumnya (`UP0000-HMBT00003_00-HMBTNLAUNCHER001.pkg`, rilis terbaru `v1.17.0`), lihat repositori terpisah di [agoy507/Launcher_HMBTN_Penyu_PS4](https://github.com/agoy507/Launcher_HMBTN_Penyu_PS4).
 
 Langkah instalasi:
 1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
