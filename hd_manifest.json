@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "pack_revision": 9,
+  "pack_revision": 10,
   "min_launcher_ver": "02.08",
-  "latest_launcher_ver": "02.16",
-  "launcher_note": "OTA #9 (v02.16): 32 friendship portraits + 12 Harbour Town 20x20 scroll rects, 38 missing Adult Horse walking/riding frames (51/51), 13 Jack lying frames unified pocketless & boot/speck fix + 4 oversized 32x56 scaled, 2 held Dog/Puppy sprites restored from C24 + 54 oversized Puppy sprites scaled (all 3 palettes), 18 animated S01 Sprinklers (36 incl+excl), Cow palettes harmonized (healthy cream + sick HD tint + pw=15 fix), Field Stick & broken stick pw=16 HD fix, Dog Ball restored from BASE, T04 title logo lifted +60px HD",
+  "latest_launcher_ver": "02.17",
+  "launcher_note": "OTA #10 (v02.17): Aligned 14 Adult Horse frames (bpp=4 & bpp=8) + aligned 56 Cow sprites (incl. 6/6 LOAD_COW) + harmonized Puppy (5 bright orange drop/walk frames) & Adult Dog fur colors (incl. f0f8b4df mahogany outlier) + OTA reliability upgrade",
   "prune_unlisted": 1,
   "layers": [
     {
       "id": "hd_layer_15_r_revisions_p2",
       "priority": 242,
-      "version": 6,
+      "version": 7,
       "enabled": 1,
       "file": "layers/hd_layer_15_r_revisions_p2.pak",
-      "size": 24992846,
-      "tex_count": 470,
-      "sha256": "9a1cb6c8437b38ebfc506019f511641efbed55f148d16f8e3d19653f48f7a814"
+      "size": 25737420,
+      "tex_count": 484,
+      "sha256": "d458a52cf7707d8f5121b5a40d9d3d81b55a711fa0ba99a41231fe37cc9ed4f5"
     },
     {
       "id": "hd_layer_15_r_revisions_p1",
@@ -79,22 +79,22 @@
     {
       "id": "hd_layer_09_e_chars_p2",
       "priority": 132,
-      "version": 6,
+      "version": 8,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p2.pak",
-      "size": 25178809,
+      "size": 25199344,
       "tex_count": 1021,
-      "sha256": "a69ea4c464df77130bb5c7f239c01ee3cda4cd1d6cb56bbc3f5260ef600550ac"
+      "sha256": "2e81659d4570748160c4318d79af55d91bd5e78892ab3eeea39ecb47e9c03a3a"
     },
     {
       "id": "hd_layer_09_e_chars_p1",
       "priority": 130,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p1.pak",
-      "size": 25594885,
-      "tex_count": 724,
-      "sha256": "0d667e3d9b8cc066c093966800e1f992c9cafc055d0b4cd39c9679aebb9e0dfc"
+      "size": 25837972,
+      "tex_count": 735,
+      "sha256": "2f231ac61d7f9d5fda55361ef31bc412cade24d5515ce6c04ea2ddfd9762e4d7"
     },
     {
       "id": "hd_layer_04_world_env_p6",
@@ -159,12 +159,12 @@
     {
       "id": "hd_layer_03_c_items_crops",
       "priority": 100,
-      "version": 6,
+      "version": 8,
       "enabled": 1,
       "file": "layers/hd_layer_03_c_items_crops.pak",
-      "size": 24723940,
+      "size": 24741335,
       "tex_count": 1183,
-      "sha256": "f1db6c5eed7b28e33e5eddec8eecd464c141d31f6352c57bf58534e4fb6fc692"
+      "sha256": "e453cbf561121c711863cdb4d64cf1377e7168ecc1c5a983315b7b4f237b5e10"
     }
   ]
 }
