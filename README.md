@@ -37,8 +37,7 @@ Total **16 layer** (`381.87 MiB` di server; masing-masing layer `<= 25 MiB`):
 
 Langkah instalasi:
 1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
-2. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**, sehingga aman berdampingan dan tidak menimpa instalasi maupun save lama `HMBT20001` (`/data/HMBTN_V20/`).
-3. *(Opsional) Pindahkan Save dari Versi Lama `HMBT20001`:* salin isi `/data/HMBTN_V20/saves/` ke `/data/HMBTN_V20_OTA/saves/` melalui **PS4-Xplorer** atau **FTP**.
+2. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
 
 ---
 
