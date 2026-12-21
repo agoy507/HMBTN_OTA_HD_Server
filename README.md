@@ -7,10 +7,10 @@ Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nat
 - **HD Delta-PAK OTA (Fallback — Raw GitHub):** `https://raw.githubusercontent.com/agoy507/HMBTN_OTA_HD_Server/main/hd_manifest.json`
 - **Penyu Gameplay OTA:** `https://sipenyu.attractively.site/files/hmbtn-loader.json`
 
-## Isi Paket HD OTA Saat Ini (`pack_revision: 10`, `latest: 02.17`)
-> OTA #10 (v02.17): Aligned 14 Adult Horse frames (bpp=4 & bpp=8) + aligned 56 Cow sprites (incl. 6/6 LOAD_COW) + harmonized Puppy (5 bright orange drop/walk frames) & Adult Dog fur colors (incl. f0f8b4df mahogany outlier) + OTA reliability upgrade
+## Isi Paket HD OTA Saat Ini (`pack_revision: 11`, `latest: 02.18`, `min_launcher_ver: 02.17`)
+> OTA #11 & v02.18 (50 layer max, baked rev 11): Perbaikan foto Jeff (p1:59) & Greg (p1:172) + penyelarasan IoU 9 frame kuda dewasa + kancing tutup tas ransel 5 frame Jack + perbaikan 5 tekstur tanah Hot Spring (g40 seamless, g26/g20/g30/g22 diselaraskan)
 
-Total **16 layer** (`381.87 MiB` di server; masing-masing layer `<= 25 MiB`):
+Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 1. `layers/hd_layer_03_c_items_crops.pak` — v8, prio `100`, `1183` tex, `23.60 MiB`
 2. `layers/hd_layer_04_world_env_p1.pak` — v4, prio `110`, `399` tex, `23.56 MiB`
 3. `layers/hd_layer_04_world_env_p2.pak` — v4, prio `112`, `205` tex, `23.54 MiB`
@@ -27,16 +27,17 @@ Total **16 layer** (`381.87 MiB` di server; masing-masing layer `<= 25 MiB`):
 14. `layers/hd_layer_12_p_portraits_p2.pak` — v2, prio `212`, `277` tex, `23.55 MiB`
 15. `layers/hd_layer_15_r_revisions_p1.pak` — v5, prio `240`, `246` tex, `23.89 MiB`
 16. `layers/hd_layer_15_r_revisions_p2.pak` — v7, prio `242`, `484` tex, `24.55 MiB`
+17. `layers/hd_layer_16_hotfix_ota11.pak` — v1, prio `250`, `21` tex, `931.01 KiB` *(hotfix Jeff, Greg, 9 frame kuda, 5 tas ransel Jack, & 5 tanah Hot Spring)*
 
 ---
 
-## 1. Instalasi Pertama Kali di PS4 (Release **`v02.17`**)
+## 1. Instalasi Pertama Kali di PS4 (Release **`v02.18`**)
 
-- **Download PKG (`v02.17`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.17) (`616,431,616` byte, `SHA-256: 40ef87c4eea932b930350271ff4fd7ebc520f5f75af2ceae8b8db0ba931769df`)
-- Seluruh layer OTA hingga **`pack_revision: 10`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 10u`, `V20_HD_MAX_LAYERS = 24u`).
+- **Download PKG (`v02.18`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.18) (`616,431,616` byte, `SHA-256: d0da483ba76894374648bdfacd2e47ecfc48f9d26c535b869f37e7df51490e2f`)
+- Seluruh layer OTA hingga **`pack_revision: 11`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, **`V20_HD_MAX_LAYERS = 50u`**).
 
 Langkah instalasi:
-1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.17.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
+1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
 2. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
 
 ---
@@ -53,7 +54,7 @@ Jika PS4 terhubung ke internet:
 
 ## 3. Update Manual untuk PS4 Offline (`HMBTN_Offline_OTA_Downloader.exe`)
 
-Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`HMBTN_Offline_OTA_Downloader.exe`** (`1,428,992` byte, `SHA-256: e67df4cb10ea51cc30eab2885c590a71afafaf4af1b7c055b686013f6f94d963`) di PC untuk mengunduh **1 set lengkap** (HD Delta Layers + update gameplay Penyu) beserta file indeks versinya (`state.ini`, `ver.txt`, `pver_id.txt`, `pver_en.txt`).
+Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`HMBTN_Offline_OTA_Downloader.exe`** (`1,428,992` byte, `SHA-256: 210b9c3a6ad2ccd9e3e571a602e8034844032ddf5d21839cfd54c3f8cf1d38f0`, support `50` layer) di PC untuk mengunduh **1 set lengkap** (HD Delta Layers + update gameplay Penyu) beserta file indeks versinya (`state.ini`, `ver.txt`, `pver_id.txt`, `pver_en.txt`).
 
 ### Download Aplikasi Downloader (Windows x64)
 - **Download Langsung:** [`HMBTN_Offline_OTA_Downloader.exe`](https://github.com/agoy507/HMBTN_OTA_HD_Server/raw/main/downloader/HMBTN_Offline_OTA_Downloader.exe)

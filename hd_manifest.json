@@ -1,11 +1,21 @@
 {
   "schema": 1,
-  "pack_revision": 10,
-  "min_launcher_ver": "02.08",
-  "latest_launcher_ver": "02.17",
-  "launcher_note": "OTA #10 (v02.17): Aligned 14 Adult Horse frames (bpp=4 & bpp=8) + aligned 56 Cow sprites (incl. 6/6 LOAD_COW) + harmonized Puppy (5 bright orange drop/walk frames) & Adult Dog fur colors (incl. f0f8b4df mahogany outlier) + OTA reliability upgrade",
+  "pack_revision": 11,
+  "min_launcher_ver": "02.17",
+  "latest_launcher_ver": "02.18",
+  "launcher_note": "OTA #11 & v02.18 (50 layer max, baked rev 11): Perbaikan foto Jeff (p1:59) & Greg (p1:172) + penyelarasan IoU 9 frame kuda dewasa + kancing tutup tas ransel 5 frame Jack + perbaikan 5 tekstur tanah Hot Spring (g40 seamless, g26/g20/g30/g22 diselaraskan)",
   "prune_unlisted": 1,
   "layers": [
+    {
+      "id": "hd_layer_16_hotfix_ota11",
+      "priority": 250,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_16_hotfix_ota11.pak",
+      "size": 953359,
+      "tex_count": 21,
+      "sha256": "b4b24cfb2642136b249881a10a98272cd6b91cee497526292653a1d5c2f2b970"
+    },
     {
       "id": "hd_layer_15_r_revisions_p2",
       "priority": 242,
