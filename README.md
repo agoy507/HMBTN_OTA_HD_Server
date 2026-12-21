@@ -97,3 +97,8 @@ Untuk setiap slot (`%d` = `1` atau `2`) di `/data/HMBTN_V20_OTA/saves/`:
 5. Fallback pola `_%d.mcd` di folder `saves/`
 
 *(Di versi Windows Penyu, fitur dialog **Impor kartu memori (kartu 1)** juga mendukung `.sav`, `.mcd`, `.mcr`, `.gme`, `.vmp`, `.mc`, dan `.ddf`; di PS4 gunakan langkah salin `card1.mcr` / `card2.mcr` di atas.)*
+
+---
+
+## Riwayat
+Repositori [agoy507/Launcher_HMBTN_Penyu_PS4](https://github.com/agoy507/Launcher_HMBTN_Penyu_PS4) (`HMBT00003`, rilis terakhir `v1.17.0`) disimpan hanya sebagai arsip sejarah pendahulu dari rilis **Native HD (`HMBT20002`)** di repositori ini.
