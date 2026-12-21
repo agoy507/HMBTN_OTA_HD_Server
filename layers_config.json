@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "pack_revision": 8,
+  "pack_revision": 9,
   "min_launcher_ver": "02.08",
-  "latest_launcher_ver": "02.15",
-  "launcher_note": "OTA #8 (v02.15): Un-collapse all 423 multi-palette BASE tex_hashes (Kurcaci 7/7 hats, UI Font 5/5 colors, Tools 5/5 tiers, Hearts 9/9), fix May friendship portrait (80x80 full smiling), 6-iter convergent Jack skin tone, Farm dirt shade match",
+  "latest_launcher_ver": "02.16",
+  "launcher_note": "OTA #9 (v02.16): 32 friendship portraits + 12 Harbour Town 20x20 scroll rects, 38 missing Adult Horse walking/riding frames (51/51), 13 Jack lying frames unified pocketless & boot/speck fix + 4 oversized 32x56 scaled, 2 held Dog/Puppy sprites restored from C24 + 54 oversized Puppy sprites scaled (all 3 palettes), 18 animated S01 Sprinklers (36 incl+excl), Cow palettes harmonized (healthy cream + sick HD tint + pw=15 fix), Field Stick & broken stick pw=16 HD fix, Dog Ball restored from BASE, T04 title logo lifted +60px HD",
   "prune_unlisted": 1,
   "layers": [
     {
@@ -16,49 +16,49 @@
     {
       "id": "hd_layer_02_ab_claire_animals",
       "priority": 150,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_02_ab_claire_animals.pak"
     },
     {
       "id": "hd_layer_03_c_items_crops",
       "priority": 100,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_03_c_items_crops.pak"
     },
     {
       "id": "hd_layer_04_world_env_p1",
       "priority": 110,
-      "version": 3,
+      "version": 4,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p1.pak"
     },
     {
       "id": "hd_layer_04_world_env_p2",
       "priority": 112,
-      "version": 3,
+      "version": 4,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p2.pak"
     },
     {
       "id": "hd_layer_04_world_env_p3",
       "priority": 114,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p3.pak"
     },
     {
       "id": "hd_layer_04_world_env_p4",
       "priority": 116,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p4.pak"
     },
     {
       "id": "hd_layer_04_world_env_p5",
       "priority": 118,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p5.pak"
     },
@@ -72,28 +72,28 @@
     {
       "id": "hd_layer_09_e_chars_p1",
       "priority": 130,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p1.pak"
     },
     {
       "id": "hd_layer_09_e_chars_p2",
       "priority": 132,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p2.pak"
     },
     {
       "id": "hd_layer_09_e_chars_p3",
       "priority": 134,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p3.pak"
     },
     {
       "id": "hd_layer_12_p_portraits_p1",
       "priority": 210,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_12_p_portraits_p1.pak"
     },
@@ -114,7 +114,7 @@
     {
       "id": "hd_layer_15_r_revisions_p2",
       "priority": 242,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_15_r_revisions_p2.pak"
     }

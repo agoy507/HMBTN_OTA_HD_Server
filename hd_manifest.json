@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "pack_revision": 8,
+  "pack_revision": 9,
   "min_launcher_ver": "02.08",
-  "latest_launcher_ver": "02.15",
-  "launcher_note": "OTA #8 (v02.15): Un-collapse all 423 multi-palette BASE tex_hashes (Kurcaci 7/7 hats, UI Font 5/5 colors, Tools 5/5 tiers, Hearts 9/9), fix May friendship portrait (80x80 full smiling), 6-iter convergent Jack skin tone, Farm dirt shade match",
+  "latest_launcher_ver": "02.16",
+  "launcher_note": "OTA #9 (v02.16): 32 friendship portraits + 12 Harbour Town 20x20 scroll rects, 38 missing Adult Horse walking/riding frames (51/51), 13 Jack lying frames unified pocketless & boot/speck fix + 4 oversized 32x56 scaled, 2 held Dog/Puppy sprites restored from C24 + 54 oversized Puppy sprites scaled (all 3 palettes), 18 animated S01 Sprinklers (36 incl+excl), Cow palettes harmonized (healthy cream + sick HD tint + pw=15 fix), Field Stick & broken stick pw=16 HD fix, Dog Ball restored from BASE, T04 title logo lifted +60px HD",
   "prune_unlisted": 1,
   "layers": [
     {
       "id": "hd_layer_15_r_revisions_p2",
       "priority": 242,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_15_r_revisions_p2.pak",
-      "size": 24675564,
-      "tex_count": 451,
-      "sha256": "d64286b877cbb44788d1f4eb7544a8554467824a75dca1141729eee30df9b9c1"
+      "size": 24992846,
+      "tex_count": 470,
+      "sha256": "9a1cb6c8437b38ebfc506019f511641efbed55f148d16f8e3d19653f48f7a814"
     },
     {
       "id": "hd_layer_15_r_revisions_p1",
@@ -39,12 +39,12 @@
     {
       "id": "hd_layer_12_p_portraits_p1",
       "priority": 210,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_12_p_portraits_p1.pak",
-      "size": 24678286,
+      "size": 24683990,
       "tex_count": 441,
-      "sha256": "12a03674cd2747584a01177013b8e7dd900b2ce1c5e57e1e973a070d80c7815c"
+      "sha256": "1e6c77b8bd7b4332ab7306ebc8eed60f69bfb255e572aadf589f73d8fe0371f9"
     },
     {
       "id": "hd_layer_01_b2_harbour",
@@ -59,42 +59,42 @@
     {
       "id": "hd_layer_02_ab_claire_animals",
       "priority": 150,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_02_ab_claire_animals.pak",
-      "size": 25713753,
+      "size": 25669573,
       "tex_count": 1019,
-      "sha256": "0f45369fca1c3d1f9f0be6e904980a1db711c995462587bc40a99d792664c2d8"
+      "sha256": "8b04b55fd3e1bc33d3bb10d1e925fc1ec186cb360edb1983ad855d9ede5e780f"
     },
     {
       "id": "hd_layer_09_e_chars_p3",
       "priority": 134,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p3.pak",
-      "size": 25659237,
+      "size": 25654339,
       "tex_count": 740,
-      "sha256": "506b8b40b0236fad26a5432131be00e230627471f26ffde7268d75b5f302e032"
+      "sha256": "5d8024a95733fd62f12af56731877d90f1490eaefdca883dc4905479d690b938"
     },
     {
       "id": "hd_layer_09_e_chars_p2",
       "priority": 132,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p2.pak",
-      "size": 24682201,
-      "tex_count": 1010,
-      "sha256": "d09707a1e817191cc6aa3258b9fb83e9652448ef9cb62325a3b3e828a7860769"
+      "size": 25178809,
+      "tex_count": 1021,
+      "sha256": "a69ea4c464df77130bb5c7f239c01ee3cda4cd1d6cb56bbc3f5260ef600550ac"
     },
     {
       "id": "hd_layer_09_e_chars_p1",
       "priority": 130,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_09_e_chars_p1.pak",
-      "size": 24707133,
-      "tex_count": 695,
-      "sha256": "a511e899cd39be48822afa365fc71da3a8fff719aec78d69267af617bcaac22b"
+      "size": 25594885,
+      "tex_count": 724,
+      "sha256": "0d667e3d9b8cc066c093966800e1f992c9cafc055d0b4cd39c9679aebb9e0dfc"
     },
     {
       "id": "hd_layer_04_world_env_p6",
@@ -109,62 +109,62 @@
     {
       "id": "hd_layer_04_world_env_p5",
       "priority": 118,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p5.pak",
-      "size": 24683573,
+      "size": 24711195,
       "tex_count": 417,
-      "sha256": "30b3b973f518c007f4dde1a9aaf434caaa36c51b30fdd0c4c6cce97045194a01"
+      "sha256": "06e7451186e872dd30ba0f8a37f7647b1609979b7c04ddbac79ad61081f1caa7"
     },
     {
       "id": "hd_layer_04_world_env_p4",
       "priority": 116,
-      "version": 4,
+      "version": 5,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p4.pak",
-      "size": 24681444,
+      "size": 24685027,
       "tex_count": 810,
-      "sha256": "6555a9ae833fe3b106140f6e7d689f3d0520d97db005cfb250290a3fe5043176"
+      "sha256": "a5c84ee3815a56b99693d4724a8b0e36694d64ae1bf811d2a957812457dfe09b"
     },
     {
       "id": "hd_layer_04_world_env_p3",
       "priority": 114,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p3.pak",
-      "size": 24682283,
+      "size": 24724061,
       "tex_count": 668,
-      "sha256": "83d367581e17eb1f29afcb344800a104f52ae13466c0cf25b62722f72ccf11f1"
+      "sha256": "6359447f0b890d17e13d7d87905a7e8f43e5d1cccc2b818cb1edde5d2410d460"
     },
     {
       "id": "hd_layer_04_world_env_p2",
       "priority": 112,
-      "version": 3,
+      "version": 4,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p2.pak",
-      "size": 24680544,
+      "size": 24685626,
       "tex_count": 205,
-      "sha256": "633c93a3997b68d74010d13db41aafb9e65afe336075ec81c5c4a171f6f7eb2c"
+      "sha256": "6ad10a93781fba05fa8bb66a38b619dce588c16e4cb219370170bcdf6412dd89"
     },
     {
       "id": "hd_layer_04_world_env_p1",
       "priority": 110,
-      "version": 3,
+      "version": 4,
       "enabled": 1,
       "file": "layers/hd_layer_04_world_env_p1.pak",
-      "size": 24696375,
+      "size": 24701746,
       "tex_count": 399,
-      "sha256": "3f97fbacb55f8fd1cbcabadc77e137998dc6940277e994b3c5dcb7365702817b"
+      "sha256": "c21c6f3c84123e81d289495bd26f09ac5203353823088ea5a858232c6d89a30f"
     },
     {
       "id": "hd_layer_03_c_items_crops",
       "priority": 100,
-      "version": 5,
+      "version": 6,
       "enabled": 1,
       "file": "layers/hd_layer_03_c_items_crops.pak",
-      "size": 24688718,
-      "tex_count": 1181,
-      "sha256": "489d09ffb5f2d8f59732ff059a461c263d90b78d064797d218c113c6b45c70bb"
+      "size": 24723940,
+      "tex_count": 1183,
+      "sha256": "f1db6c5eed7b28e33e5eddec8eecd464c141d31f6352c57bf58534e4fb6fc692"
     }
   ]
 }
