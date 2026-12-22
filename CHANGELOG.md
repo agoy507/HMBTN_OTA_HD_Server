@@ -8,7 +8,7 @@ Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Ser
 
 - **Migrasi ke format Sony FPKG (`orbis-pub-cmd.exe` v3.87):**
   - Base PKG: `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg` (`615,907,328` byte, `SHA-256: 4c11d7f6dbb823a8c372e917d0a6d31ece31f3cb08567b8afb696e878ed4c458`, `CATEGORY=gd`, `APP_VER=01.00`, `storage_type=digital50`, menyertakan `sce_sys/keystone`).
-  - Patch PKG: `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg` (`5,570,560` byte / `5.31 MiB`, `SHA-256: c5bf76734dfe1c479bcf877c47b8e09135d9cd02932dd61fa88086f319ddb1f9`, `CATEGORY=gp`, `APP_VER=02.19`, `storage_type=digital25`, tanpa `keystone`).
+  - Patch PKG: `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg` (`6,094,848` byte / `5.81 MiB`, `SHA-256: bea3708f5c880f1504b7fc59bdf561269b2e8b7e2d2913da79cf66f762420bcc`, `CATEGORY=gp`, `APP_VER=02.19`, `storage_type=digital25`, tanpa `keystone`).
   - Update launcher mulai `v02.20` dan seterusnya cukup memasang **Patch PKG** kecil tanpa uninstall base.
 - **Pembaruan Penyu v2.5 (`b614` / `p606`):**
   - `hmgame.dll` `b614` (`18,932,736` byte) + `patch_id.hmp` & `patch_en.hmp` `p606`.
@@ -18,6 +18,7 @@ Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Ser
   - Diverifikasi live di PS4: `V2.19 | PENYU B614 P606 | HD R11 (PKG)`, `imports=217 missing=0`, `matched=1`, `gp0_matched=1`, `vibe(wmem=0x233b2dc68 wsz=0x233b2dc64 pad1=[0x4bc010,0x4b8bc0] n=2)`, `59.94 FPS`.
 - **Perbaikan OTA Penyu (`v20_ota.c`):**
   - Menambahkan fallback key JSON `"id"`/`"en"` selain `"patch-id"`/`"patch-en"` di bawah objek `"patch"` agar cocok dengan `hmbtn-loader.json`.
+  - Menambahkan **popup konfirmasi sebelum download update Penyu** (`X`: Update sekarang, `O`: Tunda dulu, beserta pengingat simpan di Diary). Jika ditunda, **OTA HD tetap berjalan normal**.
   - Menambahkan logging verifikasi dan commit lengkap untuk unduhan Penyu.
 - **HD Pack rev 11 tetap tertanam:**
   - Seluruh **17 layer OTA #11** (`8,973` tekstur) tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, `V20_HD_MAX_LAYERS = 50u`).

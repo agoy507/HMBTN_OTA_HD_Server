@@ -43,7 +43,7 @@ Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 ## 1. Instalasi Pertama Kali di PS4 (Release **`v02.19`**)
 
 - **Base PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`615,907,328` byte, `SHA-256: 4c11d7f6dbb823a8c372e917d0a6d31ece31f3cb08567b8afb696e878ed4c458`) — isi `V2.19` + Penyu `b614`/`p606` + HD `rev=11` (17 layer, `8,973` tekstur), dibangun dengan `orbis-pub-cmd.exe` (`CATEGORY=gd`, `APP_VER=01.00`) agar mendukung update Patch PKG kecil mulai `v02.20` dan seterusnya.
-- **Patch PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`5,570,560` byte / `5.31 MiB`, `SHA-256: c5bf76734dfe1c479bcf877c47b8e09135d9cd02932dd61fa88086f319ddb1f9`) — opsional/direkomendasikan setelah base agar XMB PS4 langsung menampilkan **`Version 2.19`**.
+- **Patch PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`6,094,848` byte / `5.81 MiB`, `SHA-256: bea3708f5c880f1504b7fc59bdf561269b2e8b7e2d2913da79cf66f762420bcc`) — opsional/direkomendasikan setelah base agar XMB PS4 menampilkan **`Version 2.19`** sekaligus menambahkan **popup konfirmasi update Penyu (`X`: Update / `O`: Tunda)**.
 - Seluruh layer OTA hingga **`pack_revision: 11`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, **`V20_HD_MAX_LAYERS = 50u`**).
 
 Langkah instalasi:
