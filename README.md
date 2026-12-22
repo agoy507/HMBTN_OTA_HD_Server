@@ -106,5 +106,31 @@ Untuk setiap slot (`%d` = `1` atau `2`) di `/data/HMBTN_V20_OTA/saves/`:
 
 ---
 
+## 5. Panduan Tombol DualShock 4 (DS4)
+
+### Shortcut Launcher & Menu Overlay
+| Tombol DS4 | Fungsi |
+| :--- | :--- |
+| Tahan **`R1`** *(saat splash screen boot)* | Lewati pemeriksaan internet OTA (mode offline cepat) |
+| **`L3 + R3`** atau **`L1 + R1 + Touchpad`** *(di dalam game)* | Buka menu overlay launcher |
+| **`D-Pad Atas / Bawah`** *(di menu)* | Pindah pilihan menu |
+| **`D-Pad Kiri / Kanan`** *(di menu)* | Ubah nilai opsi / ganti slot Save State (`1`–`5`) |
+| **`X` (Cross)** *(di menu)* | Konfirmasi / buka submenu / **Save State** *(pada baris Save / Load State)* |
+| **`Kotak` (Square)** *(pada baris Save / Load State)* | **Load State** |
+| **`O` (Circle)** *(di menu)* | Kembali ke menu utama / tutup menu overlay |
+
+### Isi Menu Overlay Launcher
+- **Resolusi 3D (`1`–`4`, 16:9)**, **Filter 1080p**, **Frameskip (`0`–`2`)**, **Show FPS**, **Volume (`0`–`100%`)**, **Getaran DualShock 4**
+- **Save / Load State (slot `1`–`5`):** **`Kiri/Kanan`** pilih slot, **`X`** simpan, **`Kotak`** muat
+- **Submenu Cheats:** 2 toggle permanen + 6 cheat sekali pakai (`Gold +50,000`, `Lumber +100`, hati Bachelorette penuh, `Fodder & Chicken Feed +100`, hati Kurcaci penuh, hati Ternak penuh)
+- **Bahasa Game (`ID` / `EN`)** *(aktif setelah restart game)*, **Bahasa Menu (`ID` / `EN`)**, **Resume**, **Quit**
+
+### Mapping Tombol DS4 ke Game (`hmgame.dll`)
+- **`X` / `O` / `Kotak` / `Segitiga`**, **`D-Pad`**, **`L1` / `R1` / `L2` / `R2` / `L3` / `R3`**: tombol & trigger standar
+- **`Touchpad`**: `Select / Back`
+- **`Options`**: `Start`
+
+---
+
 ## Riwayat
 Repositori [agoy507/Launcher_HMBTN_Penyu_PS4](https://github.com/agoy507/Launcher_HMBTN_Penyu_PS4) (`HMBT00003`, rilis terakhir `v1.17.0`) disimpan hanya sebagai arsip sejarah pendahulu dari rilis **Native HD (`HMBT20002`)** di repositori ini.
