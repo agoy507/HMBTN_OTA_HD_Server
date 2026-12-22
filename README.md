@@ -1,11 +1,20 @@
 # HMBTN OTA & Offline Update Server (`HMBT20002`)
 
-Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nature ID v2.0 Native HD 1080p + Auto-OTA (`HMBT20002`)** di PS4, serta aplikasi downloader Windows **1 set lengkap (HD + Gameplay Penyu)** untuk PS4 offline.
+Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nature ID v2.0 Native HD 1080p + Auto-OTA (`HMBT20002`)** di PS4, serta aplikasi downloader Windows & Android **1 set lengkap (HD + Gameplay Penyu)** untuk PS4 offline.
+
+- **Riwayat Perubahan Lengkap:** lihat **[`CHANGELOG.md`](CHANGELOG.md)**
 
 ## Endpoint Resmi
 - **HD Delta-PAK OTA (Primer — GitHub Pages):** `https://agoy507.github.io/HMBTN_OTA_HD_Server/hd_manifest.json`
 - **HD Delta-PAK OTA (Fallback — Raw GitHub):** `https://raw.githubusercontent.com/agoy507/HMBTN_OTA_HD_Server/main/hd_manifest.json`
 - **Penyu Gameplay OTA:** `https://sipenyu.attractively.site/files/hmbtn-loader.json`
+
+## Alur Update (`v02.19+`)
+| Jenis Update | Cara Update | Perlu Install PKG? |
+| :--- | :--- | :--- |
+| Tekstur HD baru (`rev 12+`, maks. 50 layer) | Otomatis lewat **OTA HD** (atau downloader PC/APK) | **Tidak** |
+| Gameplay Penyu (`hmgame.dll`, `patch_id.hmp`, `patch_en.hmp`) | Otomatis lewat **OTA Penyu** (atau downloader PC/APK) | **Tidak** *(kecuali `eboot.bin` perlu diperbarui)* |
+| Launcher PS4 (`eboot.bin`: fix AOB/getar, fitur baru) | Install **Patch PKG kecil** (`v02.20_patch.pkg`, dst.) di atas `v02.19_base.pkg` | **Ya (Patch saja, tidak perlu uninstall base)** |
 
 ## Isi Paket HD OTA Saat Ini (`pack_revision: 11`, `latest: 02.19`, `min_launcher_ver: 02.17`)
 > v02.19 (Base Sony FPKG + dukungan Patch PKG v02.20+, Penyu v2.5 b614/p606, baked HD rev 11): Perbaikan AOB getaran DS4 untuk b614, perbaikan dukungan OTA Penyu key id/en, 50 layer HD max, seluruh 17 layer OTA #11 tertanam di base.
@@ -40,8 +49,10 @@ Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 Langkah instalasi:
 1. Aktifkan **GoldHEN** di PS4, lalu install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`** lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
 2. *(Direkomendasikan)* Install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`** setelah base selesai agar informasi versi di XMB PS4 tampil **`Version 2.19`**.
-3. **Catatan upgrade dari `v02.18` lama:** uninstall aplikasi `v02.18` lama sekali saja sebelum memasang `v02.19_base.pkg` (save game, memory card, dan file OTA di `/data/HMBTN_V20_OTA/` tetap aman). Mulai `v02.20` dan seterusnya, cukup install file **Patch PKG** kecil tanpa perlu uninstall base.
-4. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
+3. **Catatan penting Penyu v2.5 (`b614`):** simpan game melalui **Diary** terlebih dahulu sebelum upgrade karena **Save State** dari build lama tidak kompatibel.
+4. **Catatan upgrade dari `v02.18` lama:** uninstall aplikasi `v02.18` lama sekali saja sebelum memasang `v02.19_base.pkg` (save game, memory card, dan file OTA di `/data/HMBTN_V20_OTA/` tetap aman). Mulai `v02.20` dan seterusnya, cukup install file **Patch PKG** kecil tanpa perlu uninstall base.
+5. **Catatan tampilan versi di XMB PS4:** menu **Options → Information → Version** membaca `APP_VER=02.19` (**`2.19`**), sedangkan label kecil Title ID GoldHEN di bawah ikon XMB menampilkan Master Version (`VERSION=01.00`) — perilaku ini normal pada semua game PS4 yang memakai Patch PKG.
+6. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**. Daftar perubahan lengkap tiap versi ada di [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 

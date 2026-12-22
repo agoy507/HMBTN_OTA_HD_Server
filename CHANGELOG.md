@@ -1,0 +1,75 @@
+# Changelog — HMBTN ID v2.0 Native HD + Auto-OTA (`HMBT20002`)
+
+Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Server`, `hd_manifest.json`, `hmbtn-loader.json` Penyu, dan log verifikasi PS4.
+
+---
+
+## `v02.19` (2026-12-22) — Sony FPKG Base + Patch Support, Penyu v2.5 (`b614`/`p606`), Fix Getar DS4 & OTA Penyu
+
+- **Migrasi ke format Sony FPKG (`orbis-pub-cmd.exe` v3.87):**
+  - Base PKG: `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg` (`615,907,328` byte, `SHA-256: 4c11d7f6dbb823a8c372e917d0a6d31ece31f3cb08567b8afb696e878ed4c458`, `CATEGORY=gd`, `APP_VER=01.00`, `storage_type=digital50`, menyertakan `sce_sys/keystone`).
+  - Patch PKG: `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg` (`5,570,560` byte / `5.31 MiB`, `SHA-256: c5bf76734dfe1c479bcf877c47b8e09135d9cd02932dd61fa88086f319ddb1f9`, `CATEGORY=gp`, `APP_VER=02.19`, `storage_type=digital25`, tanpa `keystone`).
+  - Update launcher mulai `v02.20` dan seterusnya cukup memasang **Patch PKG** kecil tanpa uninstall base.
+- **Pembaruan Penyu v2.5 (`b614` / `p606`):**
+  - `hmgame.dll` `b614` (`18,932,736` byte) + `patch_id.hmp` & `patch_en.hmp` `p606`.
+  - **Penting (catatan Penyu):** simpan permainan di **Diary** sebelum update karena **Save State** dari build lama tidak kompatibel.
+- **Perbaikan AOB getaran DualShock 4 (`v20_aob_hooks.c`):**
+  - Pola `k_sig_wasm_mem_base_b521` diperbaiki agar kompatibel pada `b549` maupun `b614`.
+  - Diverifikasi live di PS4: `V2.19 | PENYU B614 P606 | HD R11 (PKG)`, `imports=217 missing=0`, `matched=1`, `gp0_matched=1`, `vibe(wmem=0x233b2dc68 wsz=0x233b2dc64 pad1=[0x4bc010,0x4b8bc0] n=2)`, `59.94 FPS`.
+- **Perbaikan OTA Penyu (`v20_ota.c`):**
+  - Menambahkan fallback key JSON `"id"`/`"en"` selain `"patch-id"`/`"patch-en"` di bawah objek `"patch"` agar cocok dengan `hmbtn-loader.json`.
+  - Menambahkan logging verifikasi dan commit lengkap untuk unduhan Penyu.
+- **HD Pack rev 11 tetap tertanam:**
+  - Seluruh **17 layer OTA #11** (`8,973` tekstur) tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, `V20_HD_MAX_LAYERS = 50u`).
+  - Update tekstur HD berikutnya (`rev 12+`) tetap otomatis via OTA HD tanpa perlu install PKG.
+- **Catatan tampilan versi di XMB PS4:**
+  - **Options → Information → Version** membaca `APP_VER=02.19` (**`2.19`**).
+  - Label kecil Title ID GoldHEN di bawah ikon XMB membaca Master Version (`VERSION=01.00`), sehingga tetap tampil `01.00` meski patch sudah aktif (perilaku normal pada game PS4 ber-patch).
+
+---
+
+## `v02.18` (2026-12-21 – 2026-12-22) — OTA #11 (`pack_revision: 11`), 50 Layer Max, Fix HD OTA PS4, Android APK
+
+- **Perbaikan 4 bug HD OTA PS4:**
+  - Mengganti pembacaan `struct stat.st_size` OpenOrbis (yang terdampak ABI offset kernel PS4) dengan `fseek`/`ftell` di `v20_ota.c`.
+  - Menambahkan daftar layer bawaan (`v20_baked_layers.h`, `V20_BAKED_LAYERS_REV = 11`) sehingga 17 layer yang sudah tertanam di PKG tidak diunduh ulang saat update `rev 11 → 12`.
+  - Memperbaiki urutan pemilihan base pack `/app0/hd_overrides_1080p.pak` agar tetap dimuat bersama delta layer (tidak turun menjadi `1 textures`).
+  - Menambahkan logging detail error (`errno`, ukuran, header, SHA-256, rename, HTTP memory) serta fail-fast setelah 2 kegagalan layer beruntun.
+- **OTA #11 (`hd_layer_16_hotfix_ota11.pak`):**
+  - Perbaikan foto potret Jeff (`p1:59`) dan Greg (`p1:172`).
+  - Penyelarasan IoU 9 frame kuda dewasa.
+  - Perbaikan kancing tutup tas ransel 5 frame Jack.
+  - Perbaikan 5 tekstur tanah Hot Spring (`g40` seamless, `g26`/`g20`/`g30`/`g22` diselaraskan).
+- **Kapasitas layer dinaikkan:** `V20_HD_MAX_LAYERS` ditingkatkan menjadi **50 layer**.
+- **Rilis downloader Android APK (`HMBTN_OTA_Downloader.apk`):**
+  - Mendukung 2 mode (**HD Delta Layers** + **Penyu Code & Patch**), verifikasi `HDPK v1` + `SHA-256`, upload **FTP GoldHEN (port `2121`)**, dan **Export Folder / OTG**.
+  - Downloader Windows (`HMBTN_Offline_OTA_Downloader.exe`) turut diperbarui untuk dukungan 50 layer.
+- **Dokumentasi `README.md`:**
+  - Menambahkan panduan import Memory Card `.mcr`/`.mcd` untuk PS4.
+  - Menambahkan panduan tombol DualShock 4 dan isi menu overlay launcher.
+
+---
+
+## `v02.17` (2026-12-21) — OTA #10 (`pack_revision: 10`)
+
+- Penyelarasan frame kuda makan dan sapi loading.
+- Penyatuan warna bulu anjing dan anak anjing.
+- Rebuild downloader offline PC.
+
+---
+
+## `v02.16` (2026-12-21) — OTA #9 (`pack_revision: 9`)
+
+- 32 potret karakter + 12 potret/aset Harbour.
+- 51/51 frame kuda, Jack berbaring + `32x56`.
+- Anjing/anak anjing digendong + 54 frame diskalakan.
+- Perbaikan sprinkler `S01`, penyelarasan sapi, stick + bola anjing, logo `T04` `+60px`.
+
+---
+
+## `v02.15` (2026-12-21) — OTA #8 (`pack_revision: 8`)
+
+- Pemisahan 423 `tex_hash` multi-palet di base pack agar tidak saling menimpa antar palet.
+- Perbaikan potret May.
+- Penyesuaian warna kulit Jack (6 iterasi).
+- Penyelarasan tekstur tanah Farm.
