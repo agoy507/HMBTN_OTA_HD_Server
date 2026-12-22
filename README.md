@@ -33,7 +33,7 @@ Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 
 ## 1. Instalasi Pertama Kali di PS4 (Release **`v02.18`**)
 
-- **Download PKG (`v02.18`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.18) (`616,431,616` byte, `SHA-256: d0da483ba76894374648bdfacd2e47ecfc48f9d26c535b869f37e7df51490e2f`)
+- **Download PKG (`v02.18`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.18) (`616,431,616` byte, `SHA-256: 2ee44979855a0275d6caf95197d56b9aae6a7578546d568ef8232bcfe14e2f23`)
 - Seluruh layer OTA hingga **`pack_revision: 11`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, **`V20_HD_MAX_LAYERS = 50u`**).
 
 Langkah instalasi:
@@ -59,6 +59,11 @@ Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`H
 ### Download Aplikasi Downloader (Windows x64)
 - **Download Langsung:** [`HMBTN_Offline_OTA_Downloader.exe`](https://github.com/agoy507/HMBTN_OTA_HD_Server/raw/main/downloader/HMBTN_Offline_OTA_Downloader.exe)
 - **Mirror (GitHub Pages):** [`HMBTN_Offline_OTA_Downloader.exe`](https://agoy507.github.io/HMBTN_OTA_HD_Server/downloader/HMBTN_Offline_OTA_Downloader.exe)
+
+### Download Aplikasi Downloader (Android APK)
+- **File:** [`HMBTN_OTA_Downloader.apk`](https://github.com/agoy507/HMBTN_OTA_HD_Server/raw/main/downloader/HMBTN_OTA_Downloader.apk) (`41,817` byte, `SHA-256: 9a91c51ce5a35f4f7cbfc99eebd59c60140921fb2cff199c439bff34db2aab38`, Android 7.0+ / API 24–34)
+- **Mirror (GitHub Pages):** [`HMBTN_OTA_Downloader.apk`](https://agoy507.github.io/HMBTN_OTA_HD_Server/downloader/HMBTN_OTA_Downloader.apk)
+- **Fitur (2 Mode):** **HD Delta Layers** (`agoy507` GitHub + fallback Raw) dan **Penyu Code & Patch** (`hmgame.dll`, `patch_id.hmp`, `patch_en.hmp`), verifikasi header `HDPK v1` + `SHA-256`, **Kirim FTP ke PS4** (GoldHEN port `2121`), dan **Export Folder / OTG**.
 
 ### Langkah Pemakaian di PC
 1. Jalankan **`HMBTN_Offline_OTA_Downloader.exe`** (tidak perlu install apa pun).
