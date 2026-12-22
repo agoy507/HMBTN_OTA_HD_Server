@@ -7,8 +7,8 @@ Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nat
 - **HD Delta-PAK OTA (Fallback — Raw GitHub):** `https://raw.githubusercontent.com/agoy507/HMBTN_OTA_HD_Server/main/hd_manifest.json`
 - **Penyu Gameplay OTA:** `https://sipenyu.attractively.site/files/hmbtn-loader.json`
 
-## Isi Paket HD OTA Saat Ini (`pack_revision: 11`, `latest: 02.18`, `min_launcher_ver: 02.17`)
-> OTA #11 & v02.18 (50 layer max, baked rev 11): Perbaikan foto Jeff (p1:59) & Greg (p1:172) + penyelarasan IoU 9 frame kuda dewasa + kancing tutup tas ransel 5 frame Jack + perbaikan 5 tekstur tanah Hot Spring (g40 seamless, g26/g20/g30/g22 diselaraskan)
+## Isi Paket HD OTA Saat Ini (`pack_revision: 11`, `latest: 02.19`, `min_launcher_ver: 02.17`)
+> v02.19 (Base Sony FPKG + dukungan Patch PKG v02.20+, Penyu v2.5 b614/p606, baked HD rev 11): Perbaikan AOB getaran DS4 untuk b614, perbaikan dukungan OTA Penyu key id/en, 50 layer HD max, seluruh 17 layer OTA #11 tertanam di base.
 
 Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 1. `layers/hd_layer_03_c_items_crops.pak` — v8, prio `100`, `1183` tex, `23.60 MiB`
@@ -31,14 +31,17 @@ Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 
 ---
 
-## 1. Instalasi Pertama Kali di PS4 (Release **`v02.18`**)
+## 1. Instalasi Pertama Kali di PS4 (Release **`v02.19`**)
 
-- **Download PKG (`v02.18`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.18) (`616,431,616` byte, `SHA-256: 2ee44979855a0275d6caf95197d56b9aae6a7578546d568ef8232bcfe14e2f23`)
+- **Base PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`615,907,328` byte, `SHA-256: 4c11d7f6dbb823a8c372e917d0a6d31ece31f3cb08567b8afb696e878ed4c458`) — isi `V2.19` + Penyu `b614`/`p606` + HD `rev=11` (17 layer, `8,973` tekstur), dibangun dengan `orbis-pub-cmd.exe` (`CATEGORY=gd`, `APP_VER=01.00`) agar mendukung update Patch PKG kecil mulai `v02.20` dan seterusnya.
+- **Patch PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`5,570,560` byte / `5.31 MiB`, `SHA-256: c5bf76734dfe1c479bcf877c47b8e09135d9cd02932dd61fa88086f319ddb1f9`) — opsional/direkomendasikan setelah base agar XMB PS4 langsung menampilkan **`Version 2.19`**.
 - Seluruh layer OTA hingga **`pack_revision: 11`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, **`V20_HD_MAX_LAYERS = 50u`**).
 
 Langkah instalasi:
-1. Aktifkan **GoldHEN** di PS4, lalu install `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.18.pkg` lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
-2. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
+1. Aktifkan **GoldHEN** di PS4, lalu install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`** lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
+2. *(Direkomendasikan)* Install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`** setelah base selesai agar informasi versi di XMB PS4 tampil **`Version 2.19`**.
+3. **Catatan upgrade dari `v02.18` lama:** uninstall aplikasi `v02.18` lama sekali saja sebelum memasang `v02.19_base.pkg` (save game, memory card, dan file OTA di `/data/HMBTN_V20_OTA/` tetap aman). Mulai `v02.20` dan seterusnya, cukup install file **Patch PKG** kecil tanpa perlu uninstall base.
+4. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**.
 
 ---
 
