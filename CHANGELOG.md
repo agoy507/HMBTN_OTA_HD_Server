@@ -4,6 +4,16 @@ Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Ser
 
 ---
 
+## OTA #12 (`pack_revision: 12`, 2026-12-23) — 46 Potret Harbour Town Penyu v2.5 (`p606`)
+
+- **Layer baru:** `layers/hd_layer_17_p606_portraits.pak` (`v1`, priority `252`, `46` tekstur, `6,405,743` byte / `6.11 MiB`, `SHA-256: 40c127690dbfa8de3f73e7ce339e32196b2f4c9634954bd287feeef7851783e1`).
+- **Cakupan aset:** seluruh **46** paket potret Harbour Town baru/diperbarui pada `patch_id-b606.hmp` (`0d 10 02 00`, `80×80` 8bpp, CLUT 256 warna) dari 6 sheet redraw (`U01`–`U06`: karakter topi baret, kumis, bandana, jaket hijau, topi jerami, dan rambut pirang).
+  - Hasil audit `p547` → `p606`: 41 potret lama sudah cocok 41/41 di `hd_layer_12_p_portraits_p1/p2.pak`; 46 potret sisanya ditambahkan di layer ini.
+  - Tidak ada bank gambar baru lain di `A_FILE.BIN` (`STR/01..04.XA` identik).
+- **Tanpa install PKG baru:** launcher **`v02.19`** (dan `v02.17+`) otomatis mengunduh hanya layer `hd_layer_17_p606_portraits.pak` (`6.11 MiB`) lewat OTA HD. Total server kini **18 layer** (`388.89 MiB`, masing-masing `<= 25 MiB`).
+
+---
+
 ## `v02.19` (2026-12-22) — Sony FPKG Base + Patch Support, Penyu v2.5 (`b614`/`p606`), Fix Getar DS4 & OTA Penyu
 
 - **Migrasi ke format Sony FPKG (`orbis-pub-cmd.exe` v3.87):**

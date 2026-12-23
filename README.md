@@ -12,14 +12,14 @@ Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nat
 ## Alur Update (`v02.19+`)
 | Jenis Update | Cara Update | Perlu Install PKG? |
 | :--- | :--- | :--- |
-| Tekstur HD baru (`rev 12+`, maks. 50 layer) | Otomatis lewat **OTA HD** (atau downloader PC/APK) | **Tidak** |
+| Tekstur HD baru (`rev 13+`, maks. 50 layer) | Otomatis lewat **OTA HD** (atau downloader PC/APK) | **Tidak** |
 | Gameplay Penyu (`hmgame.dll`, `patch_id.hmp`, `patch_en.hmp`) | Otomatis lewat **OTA Penyu** (atau downloader PC/APK) | **Tidak** *(kecuali `eboot.bin` perlu diperbarui)* |
 | Launcher PS4 (`eboot.bin`: fix AOB/getar, fitur baru) | Install **Patch PKG kecil** (`v02.20_patch.pkg`, dst.) di atas `v02.19_base.pkg` | **Ya (Patch saja, tidak perlu uninstall base)** |
 
-## Isi Paket HD OTA Saat Ini (`pack_revision: 11`, `latest: 02.19`, `min_launcher_ver: 02.17`)
-> v02.19 (Base Sony FPKG + dukungan Patch PKG v02.20+, Penyu v2.5 b614/p606, baked HD rev 11): Perbaikan AOB getaran DS4 untuk b614, perbaikan dukungan OTA Penyu key id/en, 50 layer HD max, seluruh 17 layer OTA #11 tertanam di base.
+## Isi Paket HD OTA Saat Ini (`pack_revision: 12`, `latest: 02.19`, `min_launcher_ver: 02.17`)
+> OTA #12 (pack_revision 12, Penyu v2.5 b614/p606): Menambahkan 46 potret Harbour Town baru/diperbarui (`hd_layer_17_p606_portraits.pak`, `6.11 MiB`). Base tetap `v02.19` (tidak perlu install PKG baru).
 
-Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
+Total **18 layer** (`388.89 MiB` di server; masing-masing layer `<= 25 MiB`):
 1. `layers/hd_layer_03_c_items_crops.pak` — v8, prio `100`, `1183` tex, `23.60 MiB`
 2. `layers/hd_layer_04_world_env_p1.pak` — v4, prio `110`, `399` tex, `23.56 MiB`
 3. `layers/hd_layer_04_world_env_p2.pak` — v4, prio `112`, `205` tex, `23.54 MiB`
@@ -37,6 +37,7 @@ Total **17 layer** (`382.78 MiB` di server; masing-masing layer `<= 25 MiB`):
 15. `layers/hd_layer_15_r_revisions_p1.pak` — v5, prio `240`, `246` tex, `23.89 MiB`
 16. `layers/hd_layer_15_r_revisions_p2.pak` — v7, prio `242`, `484` tex, `24.55 MiB`
 17. `layers/hd_layer_16_hotfix_ota11.pak` — v1, prio `250`, `21` tex, `931.01 KiB` *(hotfix Jeff, Greg, 9 frame kuda, 5 tas ransel Jack, & 5 tanah Hot Spring)*
+18. `layers/hd_layer_17_p606_portraits.pak` — v1, prio `252`, `46` tex, `6.11 MiB` *(46 potret Harbour Town baru/diperbarui Penyu v2.5 `p606`)*
 
 ---
 

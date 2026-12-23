@@ -1,11 +1,21 @@
 {
   "schema": 1,
-  "pack_revision": 11,
+  "pack_revision": 12,
   "min_launcher_ver": "02.17",
   "latest_launcher_ver": "02.19",
-  "launcher_note": "v02.19 (Base Sony FPKG + dukungan Patch PKG v02.20+, Penyu v2.5 b614/p606, baked HD rev 11): Perbaikan AOB getaran DS4 untuk b614, perbaikan dukungan OTA Penyu key id/en, 50 layer HD max, seluruh 17 layer OTA #11 tertanam di base.",
+  "launcher_note": "OTA #12 (pack_revision 12, Penyu v2.5 b614/p606): Menambahkan 46 potret Harbour Town baru/diperbarui (hd_layer_17_p606_portraits.pak, 6.11 MiB). Base tetap v02.19 (tidak perlu install PKG baru).",
   "prune_unlisted": 1,
   "layers": [
+    {
+      "id": "hd_layer_17_p606_portraits",
+      "priority": 252,
+      "version": 1,
+      "enabled": 1,
+      "file": "layers/hd_layer_17_p606_portraits.pak",
+      "size": 6405743,
+      "tex_count": 46,
+      "sha256": "40c127690dbfa8de3f73e7ce339e32196b2f4c9634954bd287feeef7851783e1"
+    },
     {
       "id": "hd_layer_16_hotfix_ota11",
       "priority": 250,
