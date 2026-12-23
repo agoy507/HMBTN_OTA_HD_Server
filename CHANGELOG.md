@@ -11,6 +11,7 @@ Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Ser
   - Hasil audit `p547` → `p606`: 41 potret lama sudah cocok 41/41 di `hd_layer_12_p_portraits_p1/p2.pak`; 46 potret sisanya ditambahkan di layer ini.
   - Tidak ada bank gambar baru lain di `A_FILE.BIN` (`STR/01..04.XA` identik).
 - **Tanpa install PKG baru:** launcher **`v02.19`** (dan `v02.17+`) otomatis mengunduh hanya layer `hd_layer_17_p606_portraits.pak` (`6.11 MiB`) lewat OTA HD. Total server kini **18 layer** (`388.89 MiB`, masing-masing `<= 25 MiB`).
+- **Rebuild downloader Windows:** `downloader/HMBTN_Offline_OTA_Downloader.exe` diperbarui (`1,432,064` byte, `SHA-256: b5d3aa7af8febca1190e7e0c83a5acd32329261a7fb6c11dfd34fc6e00245322`).
 
 ---
 

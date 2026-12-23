@@ -69,7 +69,7 @@ Jika PS4 terhubung ke internet:
 
 ## 3. Update Manual untuk PS4 Offline (`HMBTN_Offline_OTA_Downloader.exe`)
 
-Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`HMBTN_Offline_OTA_Downloader.exe`** (`1,428,992` byte, `SHA-256: 210b9c3a6ad2ccd9e3e571a602e8034844032ddf5d21839cfd54c3f8cf1d38f0`, support `50` layer) di PC untuk mengunduh **1 set lengkap** (HD Delta Layers + update gameplay Penyu) beserta file indeks versinya (`state.ini`, `ver.txt`, `pver_id.txt`, `pver_en.txt`).
+Jika PS4 tidak memiliki akses internet, gunakan aplikasi Windows standalone **`HMBTN_Offline_OTA_Downloader.exe`** (`1,432,064` byte, `SHA-256: b5d3aa7af8febca1190e7e0c83a5acd32329261a7fb6c11dfd34fc6e00245322`, support `50` layer) di PC untuk mengunduh **1 set lengkap** (HD Delta Layers + update gameplay Penyu) beserta file indeks versinya (`state.ini`, `ver.txt`, `pver_id.txt`, `pver_en.txt`).
 
 ### Download Aplikasi Downloader (Windows x64)
 - **Download Langsung:** [`HMBTN_Offline_OTA_Downloader.exe`](https://github.com/agoy507/HMBTN_OTA_HD_Server/raw/main/downloader/HMBTN_Offline_OTA_Downloader.exe)
