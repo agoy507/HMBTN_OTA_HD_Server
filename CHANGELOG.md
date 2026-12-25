@@ -4,6 +4,17 @@ Seluruh catatan perubahan berdasarkan riwayat rilis repositori `HMBTN_OTA_HD_Ser
 
 ---
 
+## `v02.20` (2026-12-26) — Patch PKG Perbaikan Flexible Memory PS4 (Ubin Abu-Abu / Crash) & Pruning Layer Baked Ganda
+
+- **Patch PKG:** `UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.20_patch.pkg` (`6,094,848` byte / `5.81 MiB`, `SHA-256: 1ef98956843a51b49567f0ffefcdd636072a04ad9b5c084d9d7a3d6a624be869`, `CATEGORY=gp`, `APP_VER=02.20`, dipasang langsung di atas `v02.19_base.pkg` tanpa uninstall base). Menggantikan `v02.19_patch.pkg` dan tetap menyertakan popup konfirmasi update Penyu (`X`: Update / `O`: Tunda).
+- **Akar masalah:** musl `malloc` OpenOrbis memakai `mmap64` (Flexible Memory PS4) untuk alokasi `>= 224 KiB`. Pada `v02.19`, gabungan `sh_VirtualAlloc` + cache tekstur HD + layer baked ganda menghabiskan Flexible Memory, menyebabkan tekstur gagal di-decode (ubin abu-abu polos `#808080` di Town Square/kandang ayam) lalu crash keluar ke XMB.
+- **Perbaikan `v20_win_shims.c`:** `sh_VirtualAlloc` (`>= 2 MiB`) dipindahkan ke **Direct Memory PS4** (`ORBIS_KERNEL_WB_ONION`, `memset` nol) dengan fallback `mmap` dan cleanup pada `sh_VirtualFree` serta `v20_shims_shutdown`.
+- **Perbaikan `v20_hd_override_pack.c`:** `HDPK_DECODED_CACHE_BUDGET` `192 → 96 MiB`, `HDPK_JACK_VAR_BUDGET` `48 → 16 MiB`, `HDPK_DMEM_THRESHOLD` `16 → 2 MiB` (layer `>= 2 MiB` termasuk `hd_layer_17_p606_portraits.pak` masuk Direct Memory), serta eviksi agresif & retry saat `malloc` gagal.
+- **Perbaikan `v20_hd_renderer.c`:** `V20_TEX_CACHE_BUDGET_BYTES` `64 → 32 MiB`, eviksi + flush retry saat `malloc` gagal di `resolve_cached_ps1_texture()`, serta pengamanan `ensure_cmd_capacity()` agar `r->cmds` dan `r->cmd_spans` tetap sinkron jika `realloc` gagal.
+- **Perbaikan `v20_ota.c`:** `v20_hd_ota_purge_stale_baked()` kini menyaring & menghapus layer baked redundan meski `local_rev > baked_rev`; `v20_hd_ota_sync_with_tmpl()` mengecek `v20_hd_ota_is_baked_layer()` sebelum `up_to_date` dan membersihkan file `.pak`/`.part` redundan.
+
+---
+
 ## OTA #12 (`pack_revision: 12`, 2026-12-23) — 46 Potret Harbour Town Penyu v2.5 (`p606`)
 
 - **Layer baru:** `layers/hd_layer_17_p606_portraits.pak` (`v1`, priority `252`, `46` tekstur, `6,405,743` byte / `6.11 MiB`, `SHA-256: 40c127690dbfa8de3f73e7ce339e32196b2f4c9634954bd287feeef7851783e1`).

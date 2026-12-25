@@ -16,8 +16,8 @@ Server distribusi resmi aset **Delta HD Pack** untuk **Harvest Moon: Back to Nat
 | Gameplay Penyu (`hmgame.dll`, `patch_id.hmp`, `patch_en.hmp`) | Otomatis lewat **OTA Penyu** (atau downloader PC/APK) | **Tidak** *(kecuali `eboot.bin` perlu diperbarui)* |
 | Launcher PS4 (`eboot.bin`: fix AOB/getar, fitur baru) | Install **Patch PKG kecil** (`v02.20_patch.pkg`, dst.) di atas `v02.19_base.pkg` | **Ya (Patch saja, tidak perlu uninstall base)** |
 
-## Isi Paket HD OTA Saat Ini (`pack_revision: 12`, `latest: 02.19`, `min_launcher_ver: 02.17`)
-> OTA #12 (pack_revision 12, Penyu v2.5 b614/p606): Menambahkan 46 potret Harbour Town baru/diperbarui (`hd_layer_17_p606_portraits.pak`, `6.11 MiB`). Base tetap `v02.19` (tidak perlu install PKG baru).
+## Isi Paket HD OTA Saat Ini (`pack_revision: 12`, `latest: 02.20`, `min_launcher_ver: 02.17`)
+> v02.20 (Patch PKG 5.81 MiB di atas v02.19_base.pkg + OTA #12 rev 12): Perbaikan kehabisan Flexible Memory PS4 (penyebab ubin abu-abu & keluar sendiri di Town Square/kandang ayam), pemindahan `sh_VirtualAlloc` & layer >=2 MiB ke Direct Memory, eviksi OOM, dan pembersihan layer baked ganda.
 
 Total **18 layer** (`388.89 MiB` di server; masing-masing layer `<= 25 MiB`):
 1. `layers/hd_layer_03_c_items_crops.pak` — v8, prio `100`, `1183` tex, `23.60 MiB`
@@ -41,18 +41,18 @@ Total **18 layer** (`388.89 MiB` di server; masing-masing layer `<= 25 MiB`):
 
 ---
 
-## 1. Instalasi Pertama Kali di PS4 (Release **`v02.19`**)
+## 1. Instalasi Pertama Kali di PS4 (Base **`v02.19`** + Patch **`v02.20`**)
 
 - **Base PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`615,907,328` byte, `SHA-256: 4c11d7f6dbb823a8c372e917d0a6d31ece31f3cb08567b8afb696e878ed4c458`) — isi `V2.19` + Penyu `b614`/`p606` + HD `rev=11` (17 layer, `8,973` tekstur), dibangun dengan `orbis-pub-cmd.exe` (`CATEGORY=gd`, `APP_VER=01.00`) agar mendukung update Patch PKG kecil mulai `v02.20` dan seterusnya.
-- **Patch PKG (`v02.19`):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.19) (`6,094,848` byte / `5.81 MiB`, `SHA-256: bea3708f5c880f1504b7fc59bdf561269b2e8b7e2d2913da79cf66f762420bcc`) — opsional/direkomendasikan setelah base agar XMB PS4 menampilkan **`Version 2.19`** sekaligus menambahkan **popup konfirmasi update Penyu (`X`: Update / `O`: Tunda)**.
+- **Patch PKG (`v02.20` — direkomendasikan):** [`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.20_patch.pkg`](https://github.com/agoy507/HMBTN_OTA_HD_Server/releases/tag/v02.20) (`6,094,848` byte / `5.81 MiB`, `SHA-256: 1ef98956843a51b49567f0ffefcdd636072a04ad9b5c084d9d7a3d6a624be869`) — menggantikan `v02.19_patch.pkg`. Menyertakan popup konfirmasi update Penyu (`X`: Update / `O`: Tunda) sekaligus **perbaikan kehabisan Flexible Memory PS4 (ubin abu-abu / crash keluar sendiri) & pembersihan layer baked ganda**. XMB menampilkan **`Version 2.20`**.
 - Seluruh layer OTA hingga **`pack_revision: 11`** sudah tertanam langsung di `/app0/hd_overrides_1080p.pak` (`V20_BAKED_HD_REV = 11u`, **`V20_HD_MAX_LAYERS = 50u`**).
 
 Langkah instalasi:
 1. Aktifkan **GoldHEN** di PS4, lalu install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_base.pkg`** lewat **GoldHEN -> Package Installer** (atau Remote Package Installer).
-2. *(Direkomendasikan)* Install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.19_patch.pkg`** setelah base selesai agar informasi versi di XMB PS4 tampil **`Version 2.19`**.
+2. *(Direkomendasikan — tanpa uninstall base bila sudah pasang `v02.19`)* Install **`UP0000-HMBT20002_00-HMBTNIDV20OTA001_v02.20_patch.pkg`** setelah base selesai agar perbaikan memori `v02.20` aktif dan informasi versi di XMB PS4 tampil **`Version 2.20`**.
 3. **Catatan penting Penyu v2.5 (`b614`):** simpan game melalui **Diary** terlebih dahulu sebelum upgrade karena **Save State** dari build lama tidak kompatibel.
 4. **Catatan upgrade dari `v02.18` lama:** uninstall aplikasi `v02.18` lama sekali saja sebelum memasang `v02.19_base.pkg` (save game, memory card, dan file OTA di `/data/HMBTN_V20_OTA/` tetap aman). Mulai `v02.20` dan seterusnya, cukup install file **Patch PKG** kecil tanpa perlu uninstall base.
-5. **Catatan tampilan versi di XMB PS4:** menu **Options → Information → Version** membaca `APP_VER=02.19` (**`2.19`**), sedangkan label kecil Title ID GoldHEN di bawah ikon XMB menampilkan Master Version (`VERSION=01.00`) — perilaku ini normal pada semua game PS4 yang memakai Patch PKG.
+5. **Catatan tampilan versi di XMB PS4:** menu **Options → Information → Version** membaca `APP_VER=02.20` (**`2.20`**), sedangkan label kecil Title ID GoldHEN di bawah ikon XMB menampilkan Master Version (`VERSION=01.00`) — perilaku ini normal pada semua game PS4 yang memakai Patch PKG.
 6. Paket ini memakai **`Title ID: HMBT20002`** dan folder data **`/data/HMBTN_V20_OTA/`**. Daftar perubahan lengkap tiap versi ada di [`CHANGELOG.md`](CHANGELOG.md).
 
 ---

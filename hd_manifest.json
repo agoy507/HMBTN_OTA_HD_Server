@@ -2,8 +2,8 @@
   "schema": 1,
   "pack_revision": 12,
   "min_launcher_ver": "02.17",
-  "latest_launcher_ver": "02.19",
-  "launcher_note": "OTA #12 (pack_revision 12, Penyu v2.5 b614/p606): Menambahkan 46 potret Harbour Town baru/diperbarui (hd_layer_17_p606_portraits.pak, 6.11 MiB). Base tetap v02.19 (tidak perlu install PKG baru).",
+  "latest_launcher_ver": "02.20",
+  "launcher_note": "v02.20 (Patch PKG 5.81 MiB di atas v02.19_base.pkg + OTA #12 rev 12): Perbaikan kehabisan Flexible Memory PS4 (penyebab ubin abu-abu & keluar sendiri di Town Square/kandang ayam), pemindahan sh_VirtualAlloc & layer >=2 MiB ke Direct Memory, eviksi OOM, dan pembersihan layer baked ganda.",
   "prune_unlisted": 1,
   "layers": [
     {
